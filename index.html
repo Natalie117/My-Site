@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Shop</title>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+   
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo" onclick="app.showPage('home')">MY STORE.</div>
+            <nav class="nav-links">
+                <button class="nav-btn" onclick="app.showPage('home')">Каталог</button>
+                <button class="nav-btn" onclick="app.showPage('feedback')">Відгук</button>
+                <button class="nav-btn" onclick="app.showPage('admin')">Admin</button>
+                <button class="nav-btn cart-btn" onclick="app.showPage('cart')">Кошик (<span id="cart-count">0</span>)</button>
+            </nav>
+        </div>
+    </header>
+
+    <main id="app" class="main-container">
+        </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <span class="f-brand">my SITE</span>
+            <span class="f-sep">|</span>
+            <span class="f-group">PZ-2304</span>
+            <span class="f-sep">|</span>
+            <span class="f-author">Nataliia Yukhymenko</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
